@@ -1,0 +1,18 @@
+{
+  "name": "dnd-clock",
+  "version": "1.0.0",
+  "description": "A multi-color DnD clock with morality tracking",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["dnd", "clock", "morality"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "typescript": "^5.9.3"
+  }
+}
